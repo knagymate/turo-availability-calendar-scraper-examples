@@ -1,0 +1,13 @@
+{
+  "location": "Denver, CO",
+  "makes": [
+    "Tesla"
+  ],
+  "models": [
+    "Model 3"
+  ],
+  "daysBack": 0,
+  "daysAhead": 60,
+  "includeDays": true,
+  "maxItems": 30
+}

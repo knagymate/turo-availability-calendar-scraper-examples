@@ -1,0 +1,13 @@
+{
+  "location": "Honolulu, HI",
+  "makes": [
+    "Jeep"
+  ],
+  "models": [
+    "Wrangler"
+  ],
+  "daysBack": 1095,
+  "daysAhead": 1,
+  "includeDays": false,
+  "maxItems": 50
+}

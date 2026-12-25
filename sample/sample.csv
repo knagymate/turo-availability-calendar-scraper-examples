@@ -1,0 +1,21 @@
+make,model,year,vehicleType,city,state,rating,pastDayCount,pastUnavailableDayCount,pastOccupancyPercent,pastAveragePrice,pastMinPrice,pastMaxPrice,estimatedPastRevenue,priceCurrency,upcomingDayCount,upcomingOccupancyPercent,next30DaysOccupancyPercent
+Jeep,Cherokee,2016,SUV,Denver,CO,5,60,35,58.3,40.45,30,64,1350,USD,60,61.7,80
+Land Rover,Range Rover Velar,2020,SUV,Denver,CO,5,60,13,21.7,61.62,46,86,827,USD,60,51.7,63.3
+Honda,CR-V,2016,SUV,Denver,CO,5,60,21,35,47.15,40,64,994,USD,60,15,30
+Tesla,Model Y,2025,SUV,Denver,CO,5,60,40,66.7,54.03,40,85,2065,USD,60,20,40
+BMW,i4,2025,CAR,Denver,CO,5,60,5,8.3,92,72,118,422,USD,60,16.7,26.7
+Toyota,RAV4 Hybrid,2020,SUV,Denver,CO,5,60,10,16.7,65.75,48,67,614,USD,60,36.7,73.3
+Ford,F-150,2019,TRUCK,Denver,CO,5,60,30,50,56.88,38,84,1615,USD,60,56.7,56.7
+Tesla,Cybertruck,2025,TRUCK,Denver,CO,4.92,60,16,26.7,118.88,92,165,2056.5,USD,60,30,40
+Dodge,Grand Caravan,2016,MINIVAN,Denver,CO,4.96,60,12,20,38.92,36,48,479,USD,60,21.7,43.3
+Buick,Encore,2022,SUV,Denver,CO,4.9,59,28,47.5,43.05,32,67,1132,USD,60,18.3,36.7
+Lamborghini,Urus,2020,SUV,Littleton,CO,,25,15,60,354.68,271,421,5799,USD,60,21.7,30
+Cadillac,XT6,2021,SUV,Denver,CO,4.96,60,35,58.3,50.15,35,90,1721,USD,60,50,43.3
+Ford,C-Max Energi,2017,CAR,Denver,CO,5,60,7,11.7,51,50,65,350,USD,60,23.3,46.7
+Cadillac,Escalade,2024,SUV,Denver,CO,4.92,60,32,53.3,148.07,79,241,4327,USD,60,56.7,56.7
+Subaru,Forester,2017,SUV,Denver,CO,5,60,33,55,54.67,35,75,1615,USD,60,0,0
+Tesla,Model Y,2026,SUV,Denver,CO,5,60,47,78.3,56.9,45,93,2505,USD,60,23.3,30
+Land Rover,Discovery,2020,SUV,Greenwood Village,CO,,10,4,40,67.1,65,70,268,USD,60,46.7,66.7
+Volkswagen,Passat,2017,CAR,Denver,CO,5,60,25,41.7,39.5,30,53,959,USD,60,18.3,36.7
+Porsche,Macan,2017,SUV,Englewood,CO,5,24,12,50,55,37,84,577,USD,60,15,30
+Audi,Q5,2017,SUV,Denver,CO,4.94,60,31,51.7,56.18,40,72,1814,USD,60,16.7,33.3

@@ -1,0 +1,14 @@
+{
+  "location": "Atlanta, GA",
+  "makes": [
+    "Nissan"
+  ],
+  "models": [
+    "Sentra"
+  ],
+  "minYear": 2018,
+  "daysBack": 365,
+  "daysAhead": 1,
+  "includeDays": false,
+  "maxItems": 50
+}
