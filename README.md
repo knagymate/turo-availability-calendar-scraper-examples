@@ -121,6 +121,15 @@ python to_csv.py <dataset ID> results.csv
 python to_csv.py <dataset ID> results.xlsx
 ```
 
+### Does the star rating predict bookings?
+
+[`rating_vs_reviews.py`](examples/rating_vs_reviews.py) samples cars in one city, keeps the ones with a full year of history, and groups them by number of reviews and by star rating. On Turo almost every car sits near five stars, so the star rating barely tracks how often a car is booked — the number of reviews tracks it far better. The run stops before it can cost more than one dollar.
+
+```bash
+cd examples
+python rating_vs_reviews.py
+```
+
 ## Use cases
 
 Paste one of these inputs into the Actor's JSON input in Apify Console, or use it as the input in the scripts above. Every example stops at 50 cars or fewer.
